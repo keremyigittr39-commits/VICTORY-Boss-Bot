@@ -1,0 +1,26 @@
+VİCTORY BOSS BOTU - HIZLI BAŞLANGIÇ
+====================================
+
+1) Discord Developer Portal'da yeni uygulama/bot oluştur.
+2) Bot Token'i kopyala.
+3) Bot ayarlarında "Server Members Intent" aç.
+4) Botu VİCTORY sunucusuna ekle.
+5) Bu klasörde KURULUM.bat çalıştır.
+6) Açılan .env:
+      DISCORD_TOKEN=BURAYA_TOKEN
+      GUILD_ID=BURAYA_SUNUCU_ID
+   şeklinde doldur.
+7) BASLAT.bat çalıştır.
+8) Discord'da:
+      /bosskur
+   yaz.
+9) Takip edilecek ses kanalını örneğin "🐉 Boss Odası" seç.
+10) Rapor kanalını örneğin "#boss-rapor" seç.
+
+ÖNERİLEN AYAR:
+- minimum_dakika: 3
+- oturum_bosluk: 5
+- rapor_saati: 23
+
+Bundan sonra kullanıcıların ekstra komut yazmasına gerek yok.
+Boss odasına giriş/çıkışları otomatik takip edilir.
